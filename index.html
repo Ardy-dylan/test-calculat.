@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculatrice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="calculator">
+    <div class="history-toggle" id="historyToggle">&#128214;</div>
+    <div class="history-panel" id="historyPanel">
+      <div class="history-header">
+        <span>Historique</span>
+        <button id="clearHistory">Effacer</button>
+      </div>
+      <div class="history-list" id="historyList"></div>
+    </div>
+
+    <div class="display" id="display">0</div>
+    <div class="sub-display" id="subDisplay"></div>
+
+    <div class="buttons">
+      <button class="btn btn-clear" data-action="clear">C</button>
+      <button class="btn btn-backspace" data-action="backspace">&larr;</button>
+      <button class="btn btn-operator" data-action="operator">%</button>
+      <button class="btn btn-operator" data-action="operator">&divide;</button>
+
+      <button class="btn btn-number" data-action="number">7</button>
+      <button class="btn btn-number" data-action="number">8</button>
+      <button class="btn btn-number" data-action="number">9</button>
+      <button class="btn btn-operator" data-action="operator">&times;</button>
+
+      <button class="btn btn-number" data-action="number">4</button>
+      <button class="btn btn-number" data-action="number">5</button>
+      <button class="btn btn-number" data-action="number">6</button>
+      <button class="btn btn-operator" data-action="operator">-</button>
+
+      <button class="btn btn-number" data-action="number">1</button>
+      <button class="btn btn-number" data-action="number">2</button>
+      <button class="btn btn-number" data-action="number">3</button>
+      <button class="btn btn-operator" data-action="operator">+</button>
+
+      <button class="btn btn-number btn-span" data-action="number">0</button>
+      <button class="btn btn-number" data-action="decimal">.</button>
+      <button class="btn btn-equals" data-action="equals">=</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
